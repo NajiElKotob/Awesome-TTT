@@ -58,6 +58,7 @@ If you cannot explain something in simple terms, you don't understand it. The be
 
 
 ## Whiteboards
+* [SQLBI Whiteboard](https://whiteboard.sqlbi.com/) ⭐ - sqlbi.com | The whiteboard for teaching
 * [Ziteboard](https://app.ziteboard.com/) - ziteboard.com
 * [Web Whiteboard](https://www.webwhiteboard.com/) - webwhiteboard.com
 * [AWW Board](https://awwapp.com/) - awwapp.com
