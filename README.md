@@ -98,7 +98,8 @@ If you cannot explain something in simple terms, you don't understand it. The be
 * [QR Code Monkey (vcard)](https://www.qrcode-monkey.com/#vcard) - qrcode-monkey.com | 
 
 ### QR-code photo wall
-* [snapr](https://snapr.no/) - snapr.no 
+* [snapr](https://snapr.no/) - snapr.no
+* [memwall](https://memwall.app/) - memwall.app
 
 ### Online Forms
 * [Microsoft Forms](https://forms.microsoft.com/) 
