@@ -97,6 +97,9 @@ If you cannot explain something in simple terms, you don't understand it. The be
 * [QR Tiger](https://www.qrcode-tiger.com/) - qrcode-tiger.com | Make a static QR code with logo for Free!
 * [QR Code Monkey (vcard)](https://www.qrcode-monkey.com/#vcard) - qrcode-monkey.com | 
 
+### QR-code photo wall
+* [snapr](https://snapr.no/) - snapr.no 
+
 ### Online Forms
 * [Microsoft Forms](https://forms.microsoft.com/) 
 * [Google Forms](https://docs.google.com/forms)
