@@ -96,6 +96,7 @@ If you cannot explain something in simple terms, you don't understand it. The be
 * [QR Code Generator](https://www.qr-code-generator.com/) - qr-code-generator.com
 * [QR Tiger](https://www.qrcode-tiger.com/) - qrcode-tiger.com | Make a static QR code with logo for Free!
 * [QR Code Monkey (vcard)](https://www.qrcode-monkey.com/#vcard) - qrcode-monkey.com | 
+* [MyWiFiQR vCard](https://mywifiqr.com/vcard-qr-code-generator/) – Create a static contact QR for a trainer’s handout or badge and export it as SVG or PNG.
 
 ### QR-code photo wall
 * [snapr](https://snapr.no/) - snapr.no
